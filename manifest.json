@@ -1,0 +1,20 @@
+{
+  "name": "دفتر حضور",
+  "short_name": " ادارةالحضور",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#e8f5e9",
+  "theme_color": "#2e7d32",
+  "orientation": "portrait",
+  "description": "نظام إدارة حضور وتسميع الطلاب مع حفظ السجلات والعمل بدون إنترنت.",
+  "icons": [
+    {
+      "src": "https://i.postimg.cc/prpQ16mB/shʿar-ʿrby-alsʿyd-bsyt-w-anyq-simple-yet-modern-arabic-logo-20251020-133542-0000.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
